@@ -1,5 +1,4 @@
 data/
-models/
 build*/
 __pycache__/
 *.egg-info/

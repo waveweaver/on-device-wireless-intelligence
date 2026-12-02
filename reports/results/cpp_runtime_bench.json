@@ -1,0 +1,169 @@
+{
+  "context": {
+    "date": "2026-12-02T20:49:08+05:30",
+    "host_name": "LAPTOP-1O5OG9KT",
+    "executable": "build\\runtime_bench.exe",
+    "num_cpus": 16,
+    "mhz_per_cpu": 3194,
+    "caches": [
+      {
+        "type": "Data",
+        "level": 1,
+        "size": 32768,
+        "num_sharing": 2
+      },
+      {
+        "type": "Instruction",
+        "level": 1,
+        "size": 32768,
+        "num_sharing": 2
+      },
+      {
+        "type": "Unified",
+        "level": 2,
+        "size": 524288,
+        "num_sharing": 2
+      },
+      {
+        "type": "Unified",
+        "level": 3,
+        "size": 16777216,
+        "num_sharing": 16
+      }
+    ],
+    "load_avg": [],
+    "library_version": "v1.9.1",
+    "library_build_type": "release",
+    "json_schema_version": 1
+  },
+  "benchmarks": [
+    {
+      "name": "BM_Fp32_mean",
+      "family_index": 0,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Fp32",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "mean",
+      "aggregate_unit": "time",
+      "iterations": 5,
+      "real_time": 3.7899251116105652e+03,
+      "cpu_time": 3.7667410714285716e+03,
+      "time_unit": "ns",
+      "weight_bytes": 1.7016000000000000e+04
+    },
+    {
+      "name": "BM_Fp32_median",
+      "family_index": 0,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Fp32",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "median",
+      "aggregate_unit": "time",
+      "iterations": 5,
+      "real_time": 3.7792360491144855e+03,
+      "cpu_time": 3.7493024553571427e+03,
+      "time_unit": "ns",
+      "weight_bytes": 1.7016000000000000e+04
+    },
+    {
+      "name": "BM_Fp32_stddev",
+      "family_index": 0,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Fp32",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "stddev",
+      "aggregate_unit": "time",
+      "iterations": 5,
+      "real_time": 2.6821956094633634e+01,
+      "cpu_time": 3.8993930969216883e+01,
+      "time_unit": "ns",
+      "weight_bytes": 0.0000000000000000e+00
+    },
+    {
+      "name": "BM_Fp32_cv",
+      "family_index": 0,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Fp32",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "cv",
+      "aggregate_unit": "percentage",
+      "iterations": 5,
+      "real_time": 7.0771731115381814e-03,
+      "cpu_time": 1.0352166562494318e-02,
+      "time_unit": "ns",
+      "weight_bytes": 0.0000000000000000e+00
+    },
+    {
+      "name": "BM_Int8_mean",
+      "family_index": 1,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Int8",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "mean",
+      "aggregate_unit": "time",
+      "iterations": 5,
+      "real_time": 5.0669004000010327e+03,
+      "cpu_time": 5.0312500000000009e+03,
+      "time_unit": "ns",
+      "weight_bytes": 5.2120000000000000e+03
+    },
+    {
+      "name": "BM_Int8_median",
+      "family_index": 1,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Int8",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "median",
+      "aggregate_unit": "time",
+      "iterations": 5,
+      "real_time": 5.0674639999851943e+03,
+      "cpu_time": 5.0000000000000000e+03,
+      "time_unit": "ns",
+      "weight_bytes": 5.2120000000000000e+03
+    },
+    {
+      "name": "BM_Int8_stddev",
+      "family_index": 1,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Int8",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "stddev",
+      "aggregate_unit": "time",
+      "iterations": 5,
+      "real_time": 9.0828877250308615e+00,
+      "cpu_time": 1.3072812914594294e+02,
+      "time_unit": "ns",
+      "weight_bytes": 0.0000000000000000e+00
+    },
+    {
+      "name": "BM_Int8_cv",
+      "family_index": 1,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Int8",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "cv",
+      "aggregate_unit": "percentage",
+      "iterations": 5,
+      "real_time": 1.7925925137642360e-03,
+      "cpu_time": 2.5983230637702942e-02,
+      "time_unit": "ns",
+      "weight_bytes": 0.0000000000000000e+00
+    }
+  ]
+}
